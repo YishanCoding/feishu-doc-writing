@@ -1,2 +1,52 @@
-# feishu-doc-writing
-飞书文档撰写 skill：让 AI 用规范的简体中文书面语，写出结论清晰、依据充分、图表得当的飞书文档
+# 飞书文档撰写 skill
+
+让 AI 编程助手（如 Claude Code、Codex）用规范的简体中文书面语，写出结论清晰、依据充分、图表得当的飞书文档。
+
+适用于方案、需求、问题说明、审阅稿、周报、规划、调研、SOP、复盘和交接等文档。
+
+## 安装
+
+将本仓库克隆到所用工具的 skill 目录，然后重新打开工具。
+
+Claude Code：
+
+```bash
+git clone https://github.com/YishanCoding/feishu-doc-writing.git ~/.claude/skills/feishu-doc-writing
+```
+
+Codex：
+
+```bash
+git clone https://github.com/YishanCoding/feishu-doc-writing.git ~/.agents/skills/feishu-doc-writing
+```
+
+更新时，在克隆后的目录中运行 `git pull`。
+
+如需由 AI 直接写入飞书，请先安装并登录[飞书官方命令行工具](https://github.com/larksuite/cli)。未安装时，AI 会交付 Markdown 正文和 HTML 文件，由您自行导入飞书。
+
+## 使用
+
+直接说明需要撰写的内容，并提供材料。例如：
+
+- 「根据这份会议纪要，写一篇新协作流程，发给没有参会的设计和测试同事。」
+- 「把这周的数据整理成周报，沿用上周的格式。」
+- 「设计师反馈这篇需求看不出重点，请优化。」
+
+提供的背景越具体，结果越准确。建议说明读者是谁、读者看完后需要做什么，以及是否有需要沿用的格式。
+
+AI 可能误读材料。发送前，请核对文档中的数字、负责人和时间。
+
+## 文件说明
+
+| 文件 | 内容 |
+|---|---|
+| [SKILL.md](SKILL.md) | 撰写流程、文档结构、内容、可视化和语言要求 |
+| [references/example.md](references/example.md) | 一篇完整范文，内容和数据均为虚构 |
+| [references/visual.md](references/visual.md) | 白板、HTML 块、图表和品牌样式要求 |
+| [assets/](assets/) | JuJuBit 和 Tripo 的 logo |
+
+## 反馈
+
+使用中遇到问题，请提交 [issue](https://github.com/YishanCoding/feishu-doc-writing/issues)，并附上原始要求和不符合预期的段落。本仓库是公开的，请先删除内部数据、客户信息和内部链接。
+
+JuJuBit 和 Tripo 的名称与 logo 归各自权利人所有，仅用于制作对应品牌的文档。
