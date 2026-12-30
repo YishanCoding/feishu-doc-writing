@@ -1,4 +1,4 @@
-<img src=".github/icon.svg" alt="飞书文档撰写图标" width="96">
+<img src=".github/icon.png" alt="飞书文档撰写图标" width="96">
 
 # 飞书文档撰写 skill
 
