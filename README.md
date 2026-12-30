@@ -1,3 +1,5 @@
+<img src=".github/icon.svg" alt="飞书文档撰写图标" width="96">
+
 # 飞书文档撰写 skill
 
 让 AI 编程助手（如 Claude Code、Codex）用规范的简体中文书面语，写出结论清晰、依据充分、图表得当的飞书文档。
@@ -22,7 +24,7 @@ git clone https://github.com/YishanCoding/feishu-doc-writing.git ~/.agents/skill
 
 更新时，在克隆后的目录中运行 `git pull`。
 
-如需由 AI 直接写入飞书，请先安装并登录[飞书官方命令行工具](https://github.com/larksuite/cli)。未安装时，AI 会交付 Markdown 正文和 HTML 文件，由您自行导入飞书。
+如需由 AI 直接写入飞书，请先安装并登录[飞书官方命令行工具](https://github.com/larksuite/cli)。未安装时，AI 会交付 Markdown 正文，并按需附上 HTML 文件，由您自行导入飞书。
 
 ## 使用
 
