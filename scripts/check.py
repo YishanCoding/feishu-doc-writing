@@ -100,7 +100,7 @@ def check(text, source=""):
         if len(marks) > BOLD:
             out.append(f"一段加粗 {len(marks)} 处，超过 {BOLD} 处：「{t[:20]}…」")
         out += [f"加粗 {len(b)} 字，建议只标关键词或数字：「{b[:20]}…」" for b in marks if len(b) > BOLD_LEN]
-    total, limit = sum(len(re.findall(BOLDS, x)) for x in paras), max(3, int(total_size / 1000 * DENSITY))
+    total, limit = sum(len(re.findall(BOLDS, x)) for x in paras), max(3, int(sum(size(x) for x in paras) / 1000 * DENSITY))
     if total > limit:
         out.append(f"正文加粗共 {total} 处，建议不超过 {limit} 处")
     if source and total_size > size(source):

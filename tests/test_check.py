@@ -33,6 +33,12 @@ class CheckTest(unittest.TestCase):
         self.has("一段加粗 3 处", "**一**和\n**二**和\n**三**")
         self.clean("- **一**\n- **二**")
 
+    def test_bold_density_ignores_table(self):
+        body = "**一**和**二**\n\n**三**和**四**\n\n"
+        table = T.format("项|值") + "".join(f"|{'甲' * 40}|{'乙' * 40}|\n" for _ in range(12))
+        self.has("正文加粗共 4 处", body)
+        self.has("正文加粗共 4 处", body + table)
+
     def test_vague(self):
         self.has("占位", "负责人为 XX")
         self.has("占位", "交互同线上")

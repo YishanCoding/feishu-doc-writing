@@ -43,7 +43,7 @@ AI 可能误读材料。发送前，请核对文档中的数字、负责人和�
 
 | 文件 | 内容 |
 |---|---|
-| [SKILL.md](SKILL.md) | 五条原则、写作步骤，以及各原则下的具体规则 |
+| [SKILL.md](SKILL.md) | 六条原则、写作步骤，以及各原则下的具体规则 |
 | [references/doc-types.md](references/doc-types.md) | 各类文档的论证顺序和写作要点，以及不同读者需要的详略 |
 | [references/visual.md](references/visual.md) | 表格、配图、加粗、颜色、白板、HTML 块和品牌样式要求 |
 | [references/review.md](references/review.md) | 文档质量的检查项、等级和修改建议的写法 |
