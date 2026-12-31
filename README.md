@@ -4,7 +4,7 @@
 
 让 AI 编程助手（如 Claude Code、Codex）用规范的简体中文书面语，写出结论清晰、依据充分、图表得当的飞书文档。
 
-适用于方案、需求、问题说明、审阅稿、周报、规划、调研、SOP、复盘和交接等文档。
+适用于汇报、讲想法、方案、需求、问题说明、审阅稿、周报、规划、调研、测试报告、SOP、复盘和交接等文档，也可以评价现有文档的质量。
 
 ## 安装
 
@@ -33,6 +33,7 @@ git clone https://github.com/YishanCoding/feishu-doc-writing.git ~/.agents/skill
 - 「根据这份会议纪要，写一篇新协作流程，发给没有参会的设计和测试同事。」
 - 「把这周的数据整理成周报，沿用上周的格式。」
 - 「设计师反馈这篇需求看不出重点，请优化。」
+- 「评价这篇方案的质量，指出最应当先改的 3 处。」
 
 提供的背景越具体，结果越准确。建议说明读者是谁、读者看完后需要做什么，以及是否有需要沿用的格式。
 
@@ -42,9 +43,11 @@ AI 可能误读材料。发送前，请核对文档中的数字、负责人和�
 
 | 文件 | 内容 |
 |---|---|
-| [SKILL.md](SKILL.md) | 撰写流程、文档结构、内容、可视化和语言要求 |
-| [references/example.md](references/example.md) | 一篇完整范文，内容和数据均为虚构 |
-| [references/visual.md](references/visual.md) | 白板、HTML 块、图表和品牌样式要求 |
+| [SKILL.md](SKILL.md) | 七条原则、写作步骤，以及各原则下的具体规则 |
+| [references/doc-types.md](references/doc-types.md) | 各类文档的论证顺序和写作要点，以及不同读者需要的详略 |
+| [references/visual.md](references/visual.md) | 表格、配图、加粗、颜色、白板、HTML 块和品牌样式要求 |
+| [references/review.md](references/review.md) | 文档质量的检查项、等级和修改建议的写法 |
+| [scripts/check.py](scripts/check.py) | 检查草稿的格式问题，需要 Python 3；修改后运行 `python3 -m unittest discover tests` |
 | [assets/](assets/) | JuJuBit 和 Tripo 的 logo |
 
 ## 反馈
