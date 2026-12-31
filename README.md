@@ -43,8 +43,8 @@ AI 可能误读材料。发送前，请核对文档中的数字、负责人和�
 
 | 文件 | 内容 |
 |---|---|
-| [SKILL.md](SKILL.md) | 撰写流程、文档结构、内容、可视化和语言要求 |
-| [references/doc-types.md](references/doc-types.md) | 各类文档的写作要点，以及不同读者需要的详略 |
+| [SKILL.md](SKILL.md) | 五条原则、写作步骤，以及各原则下的具体规则 |
+| [references/doc-types.md](references/doc-types.md) | 各类文档的论证顺序和写作要点，以及不同读者需要的详略 |
 | [references/visual.md](references/visual.md) | 表格、配图、加粗、颜色、白板、HTML 块和品牌样式要求 |
 | [references/review.md](references/review.md) | 文档质量的检查项、等级和修改建议的写法 |
 | [scripts/check.py](scripts/check.py) | 检查草稿的格式问题，需要 Python 3；修改后运行 `python3 -m unittest discover tests` |
